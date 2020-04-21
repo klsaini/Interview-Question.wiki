@@ -1,9 +1,7 @@
 
 Modules
 
-Sub-Topics
-
-# ### Core Java
+# Core Java
 
 * OOPs, classes, interfaces, inner classes, Generics etc
 
