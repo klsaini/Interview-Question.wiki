@@ -6,6 +6,7 @@ getMin() -- Retrieve the minimum element in the stack.
 
 Input
 ["MinStack","push","push","push","getMin","pop","top","getMin"]
+
 [[],[-2],[0],[-3],[],[],[],[]]
 
 Output
