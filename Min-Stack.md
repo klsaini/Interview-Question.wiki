@@ -5,12 +5,12 @@ top() -- Get the top element.
 getMin() -- Retrieve the minimum element in the stack.
 
 Input
-["MinStack","push","push","push","getMin","pop","top","getMin"]
+* ["MinStack","push","push","push","getMin","pop","top","getMin"]
 
-[[],[-2],[0],[-3],[],[],[],[]]
+* [[],[-2],[0],[-3],[],[],[],[]]
 
-Output
-[null,null,null,null,-3,null,0,-2]
+* Output
+* [null,null,null,null,-3,null,0,-2]
 
 Explanation
 MinStack minStack = new MinStack();
